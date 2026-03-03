@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlmodel
+pydantic-settings
+python-jose
+bcrypt
+pytest
+httpx
+pytest-cov
